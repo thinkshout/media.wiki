@@ -1,4 +1,4 @@
-This page will discuss the current state of the [Media project](https://github.com/drupal-media/media) and why it is a better fit for us at this time. We'll also go into some of the features of Media that we might not want to use out of the box, that I've hamstrung in this version of the module.
+This page will discuss the current state of the [Media project](https://github.com/drupal-media/media) and why it is a better fit for us at this time. We'll also go into some of the features of Media that we might not want to use out of the box, that I've hamstrung in [our version](https://github.com/thinkshout/media) of the module.
 
 ## What Media is
 In short, it's a module designed to collect all sorts of related media modules into one uber module. In its current implementation, it requires a lot of submodules. See:
@@ -8,39 +8,39 @@ https://drupal-media.gitbooks.io/drupal8-guide/content/
 ## How it works
 Media's media management system is much more familiar if you've used Media in D7. Here I'll focus on the WYSIWYG button.
 
----- WYSIWYG BUTTON HERE ----
+![Shows image of media button in WYSIWYG toolbar](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-button.png)
 
 When you click the star button, the Media dialog box opens
 
----- Media dialog box HERE ----
+![Shows the Media Library modal](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-library.png)
 
-There are five tabs in this box -- a difference from the Lightning distro: All media, My media, Add video, Add Image, and Add document. I'll go into further details about a few of these sections below.
+There are five tabs in this box -- a difference from the Lightning distro: All media, My media, Add Images, Add video, and Add document. I'll go into further details about a few of these sections below.
 
 **All media/My media**:
 
----- Library dialog box HERE ----
+![Shows the Media Library modal](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-library.png)
 
 The Library search form is more complex, allowing the user to apply a published status and a sort. Selecting an image changes the style slightly, giving the desired item a green border and a checkbox overlay.
 
----- Green glow/check box HERE ----
+![Shows the Media Library modal with an image selected](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-library-selected.png)
 
-**Add Image**
+**Add Images**
 
----- Add image dialog box HERE ----
+![Shows the Add images modal on initial load](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-default-file-upload.png)
 
-`TODO: Go into drag and drop`
+Note that this entire area is somewhat deceptive -- not only does it say you can Add image**s**, the File upload's help text is "Drag and drop **files** here to upload". That all seems to be telling me that this tab accepts multiple files, but when you attempt to add multiple files, you get an error that only one file is allowed.
+
+For the Thinkshout version of the module, this drag-and-drop behavior is disabled, as explained in the "What's stripped here" section below. We replace this tab with an "Add image" tab, which shows the entity form that matches what you see when you add an image manually through /media/add/image.
 
 **Add Document**
 
----- Add document dialog box HERE ----
+![Shows the Add document modal on initial load](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-default-document.png)
 
 On this tab you see the Document Media entity form which matches what you would see if you added the entity manually through /media/add/document:
 
----- Example form here ----
-
 **Add video**
 
----- Add video box HERE ----
+![Shows the Add video modal on initial load](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-default-video.png)
 
 On this tab you see the Video Media entity form which matches what you would see if you added the entity manually through /media/add/video
 
@@ -48,7 +48,7 @@ On this tab you see the Video Media entity form which matches what you would see
 
 When you select your media for Lightning, you have the option to choose which view mode to display. This is standard Entity Browser behavior:
 
----- Example Entity Browser window HERE ----
+![Shows form to alter your media based on view mode](https://raw.githubusercontent.com/wiki/thinkshout/media/images/embed-media-as-thumbnail.png)
 
 ## What Media does well:
 **Exposes you to what's available**
@@ -77,3 +77,5 @@ These are cool, but require a lot of submodules to make work, and would likely n
 The original module is using dropzone.js to turn the uploads form on the WYSIWYG button into a drag and drop zone. However, this is confusing, because I can only select one file at a time there. My first instinct was to drop 4 files from my desktop onto the dropzone. This causes an error.
 
 Eventually the [dropzonejs](https://www.drupal.org/project/dropzonejs) module is planning to add a multi-file field. When that happens, it will become much more useful, although the basic functionality is the same with current file upload fields -- you'll just get a bigger target box.
+
+It's also possible that this behavior is intended to be used for slideshow/gallery content in a way I couldn't discover.
