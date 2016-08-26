@@ -14,21 +14,21 @@ Lightning's media management system is straightforward. Here I'll focus on the W
 
 When you click the star button, the Media dialog box opens
 
----- Media dialog box HERE ----
+![Shows the Lightning media library modal](https://raw.githubusercontent.com/wiki/thinkshout/media/images/lightning-library.png)
 
 There are only three tabs in this box -- a difference from the media module: Library, Upload, and Create Embed. I'll go into further details about each section below.
 
 **Library**:
 
----- Library dialog box HERE ----
+![Shows the Lightning media library modal](https://raw.githubusercontent.com/wiki/thinkshout/media/images/lightning-library.png)
 
 The Library search form is simple, using just keywords and entity types. Selecting an image changes the style slightly, giving the desired item a green glow
 
----- Green glow box HERE ----
+![Shows the Lightning media library modal with an image selected](https://raw.githubusercontent.com/wiki/thinkshout/media/images/lightning-library-selected.png)
 
 **Upload**
 
----- Upload dialog box HERE ----
+![Shows initial view for the Upload tab modal](https://raw.githubusercontent.com/wiki/thinkshout/media/images/upload-file-initial-lightning.png)
 
 The Upload section is also very simple: Just an upload box. You can click the "Choose File" button OR drag and drop a file onto this input to add one.
 
@@ -36,11 +36,11 @@ You are then given the chance to save your uploaded file as an entity. Note: Lig
 
 Then, based on the document you uploaded, you see the correct Media entity form (image or document) which matches what you would see if you added the entity manually through /media/add/image or /media/add/document:
 
----- Example form here ----
+![Shows the Upload tab modal after you've uploaded a file](https://raw.githubusercontent.com/wiki/thinkshout/media/images/uploaded-file-lightning.png)
 
 **Create Embed**
 
----- Create Embed box HERE ----
+![Shows initial view for the Create Embed tab modal](https://raw.githubusercontent.com/wiki/thinkshout/media/images/create-embed-form.png)
 
 The Create Embed box is also very simple: Just a textarea that can accept any kind of video or oembed-able url. Like the Uploads section, the Embed section parses your values and creates the correct type of Media entity automatically. There's no need to say "This is a tweet" or "This is a video" -- the same tab understands that.
 
@@ -48,7 +48,7 @@ The Create Embed box is also very simple: Just a textarea that can accept any ki
 
 When you select your media for Lightning, you have the option to choose which view mode to display. This is standard Entity Browser behavior:
 
----- Example Entity Browser window HERE ----
+![Shows form to alter your media based on view mode](https://raw.githubusercontent.com/wiki/thinkshout/media/images/embed-media-as-thumbnail.png)
 
 ## What Lightning does well:
 **Simple Media Browser experience**
