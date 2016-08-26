@@ -24,6 +24,8 @@ The Library search form is more complex, allowing the user to apply a published 
 
 ![Shows the Media Library modal with an image selected](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-library-selected.png)
 
+Also note that unlike Lightning, the Media module gives you a tab for only items you've uploaded, which can be a nice feature and security option. This could, of course, be added to Lightning.
+
 **Add Images**
 
 ![Shows the Add images modal on initial load](https://raw.githubusercontent.com/wiki/thinkshout/media/images/media-default-file-upload.png)
@@ -57,6 +59,9 @@ The Media module's approach is "Give them the lot and let them disable what they
 **Just a module**
 The Media module is just that -- a module with a bunch of dependencies, but a module nonetheless. It doesn't get in the way of our own profiles.
 
+**Crop available out of the box**
+The Media module gives you the option of cropping your images out of the box. This is obviously of varying usefulness depending on the client and situation, and this behavior could use some deeper though, but it does work. See https://drupal-media.gitbooks.io/drupal8-guide/content/modules/crop/intro.html for more info.
+
 ## What Media does that isn't great for Thinkshout:
 **Additional, unneeded behavior**
 Just as Media lets you know about all this cool behavior, it also assumes you'll want all of it. You need to go through and delete unwanted view modes, bundles, and features if you think the client will not use them correctly, or if they're too buggy.
@@ -68,6 +73,9 @@ https://github.com/drupal-media/media/pull/22
 
 **Less mature repo**
 Compared to Lightning, which has a build up on D.O. That being said, this is being handled by what looks like the official Drupal Media team, so it likely has promise.
+
+**You can't add Tweets and Instagram items from the WYSIWYG**
+Unlike Lightning, which combines all external sources into one textarea, the Media module wants a tab for each media entity. This isn't available out of the box, but it would be simple enough to add tabs for each in the future. And you can still choose existing external media in the media library. You just can't add it there.
 
 ## What's stripped here
 **Galleries/Slideshows**
