@@ -10,7 +10,7 @@ https://youtu.be/NOYnMGlylvI?t=1153 (that should start you at the 19:00 minute m
 ## How it works
 Lightning's media management system is straightforward. Here I'll focus on the WYSIWYG button.
 
----- WYSIWYG BUTTON HERE ----
+![Shows the Lightning star WYSIWYG button](https://raw.githubusercontent.com/wiki/thinkshout/media/images/lightning-button.png)
 
 When you click the star button, the Media dialog box opens
 
