@@ -1,0 +1,79 @@
+This page will discuss the current state of the [Media project](https://github.com/drupal-media/media) and why it is a better fit for us at this time. We'll also go into some of the features of Media that we might not want to use out of the box, that I've hamstrung in this version of the module.
+
+## What Media is
+In short, it's a module designed to collect all sorts of related media modules into one uber module. In its current implementation, it requires a lot of submodules. See:
+
+https://drupal-media.gitbooks.io/drupal8-guide/content/
+
+## How it works
+Media's media management system is much more familiar if you've used Media in D7. Here I'll focus on the WYSIWYG button.
+
+---- WYSIWYG BUTTON HERE ----
+
+When you click the star button, the Media dialog box opens
+
+---- Media dialog box HERE ----
+
+There are five tabs in this box -- a difference from the Lightning distro: All media, My media, Add video, Add Image, and Add document. I'll go into further details about a few of these sections below.
+
+**All media/My media**:
+
+---- Library dialog box HERE ----
+
+The Library search form is more complex, allowing the user to apply a published status and a sort. Selecting an image changes the style slightly, giving the desired item a green border and a checkbox overlay.
+
+---- Green glow/check box HERE ----
+
+**Add Image**
+
+---- Add image dialog box HERE ----
+
+`TODO: Go into drag and drop`
+
+**Add Document**
+
+---- Add document dialog box HERE ----
+
+On this tab you see the Document Media entity form which matches what you would see if you added the entity manually through /media/add/document:
+
+---- Example form here ----
+
+**Add video**
+
+---- Add video box HERE ----
+
+On this tab you see the Video Media entity form which matches what you would see if you added the entity manually through /media/add/video
+
+**What happens when you select your media**
+
+When you select your media for Lightning, you have the option to choose which view mode to display. This is standard Entity Browser behavior:
+
+---- Example Entity Browser window HERE ----
+
+## What Media does well:
+**Exposes you to what's available**
+The Media module's approach is "Give them the lot and let them disable what they don't want." This means you will find out about helpful Media modules, like Image Crop, and Gallery entities that can be displayed using Slick Carousel. 
+
+**Just a module**
+The Media module is just that -- a module with a bunch of dependencies, but a module nonetheless. It doesn't get in the way of our own profiles.
+
+## What Media does that isn't great for Thinkshout:
+**Additional, unneeded behavior**
+Just as Media lets you know about all this cool behavior, it also assumes you'll want all of it. You need to go through and delete unwanted view modes, bundles, and features if you think the client will not use them correctly, or if they're too buggy.
+
+**Composer.json file needs work**
+You can't use composer to get the media module right now. I have a PR in for this:
+
+https://github.com/drupal-media/media/pull/22
+
+**Less mature repo**
+Compared to Lightning, which has a build up on D.O. That being said, this is being handled by what looks like the official Drupal Media team, so it likely has promise.
+
+## What's stripped here
+**Galleries/Slideshows**
+These are cool, but require a lot of submodules to make work, and would likely need to be themed for each client. In this version, I've removed the entire concept of the Gallery.
+
+**Drag and drop**
+The original module is using dropzone.js to turn the uploads form on the WYSIWYG button into a drag and drop zone. However, this is confusing, because I can only select one file at a time there. My first instinct was to drop 4 files from my desktop onto the dropzone. This causes an error.
+
+Eventually the [dropzonejs](https://www.drupal.org/project/dropzonejs) module is planning to add a multi-file field. When that happens, it will become much more useful, although the basic functionality is the same with current file upload fields -- you'll just get a bigger target box.
