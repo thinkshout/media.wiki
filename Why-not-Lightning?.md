@@ -55,7 +55,7 @@ When you select your media for Lightning, you have the option to choose which vi
 The significant thing Lightning gives the user is simplicity. They have nicely reduced and streamlined upload and embed forms as mentioned above. They also don't enable a lot of additional behavior (no slideshow, no cropping, no drag and drop, no multi-image) to reduce confusion for new site builders. They keep things simple and let you decide what additional features you want.
 
 **Stability**
-Lightning is also actively maintained with detailed roadmaps. Releases come frequently.
+Lightning is also actively maintained with detailed roadmaps. Releases come frequently, and it also has a suite of Behat tests all ready to go (although many of these are not related to the Media section).
 
 ## What Lightning does that isn't great for Thinkshout:
 **Additional, unneeded behavior**
